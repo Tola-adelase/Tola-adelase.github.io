@@ -270,12 +270,3 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 #panel-work .project-info{padding:20px 18px 24px}
 #panel-work .lab-spotlight{padding-bottom:0;gap:0}
 }
-
-/* Sage work cards */
-.sage-art{background:#1f2f2a;color:#e4eee8;border:1px solid #3d5149;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-.sage-art>span,.sage-art>small{font:9px/1.6 monospace;letter-spacing:1.2px}
-.sage-chips{display:flex;flex-wrap:wrap;gap:8px}
-.sage-chips i{font:italic 17px Georgia,serif;border:1px solid #7f9a8e;border-radius:20px;padding:4px 12px}
-.sage-tags{font:10px/1.7 monospace;letter-spacing:.5px;color:var(--muted)}
-.sage-note{grid-column:1/-1;font:10px/1.7 monospace;color:var(--muted);margin:0 0 12px;padding-bottom:22px;border-bottom:1px solid var(--line)}
-#panel-work .project-card[data-kind="sage"]{--project-accent:var(--accent-gold)}

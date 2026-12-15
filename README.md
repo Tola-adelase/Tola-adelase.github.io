@@ -2,7 +2,7 @@
 
 [Live portfolio](https://tola-adelase.github.io/) · [Football Match Lab](https://tola-adelase.github.io/football-match-lab.html)
 
-Summaries of my commercial analytics work at Sage, personal and academic Data Science projects, football and writing. Sage work is described in general terms only: no employer data, figures, screenshots or internal names are published here.
+Personal and academic Data Science projects, professional background, football and writing. Employer data and private work projects are not published here.
 
 ## Run locally
 
