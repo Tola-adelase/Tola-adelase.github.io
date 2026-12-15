@@ -239,3 +239,4 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 .dbt-card{margin-top:28px}.dbt-card .project-preview{display:flex;flex-direction:column;justify-content:space-between;gap:14px}.dbt-card .project-preview>p{font:10px monospace;letter-spacing:1px}
 .hero-hello{font-size:17px;color:var(--muted);margin:18px 0 -8px}.hero-stack{font:12px/1.7 monospace;letter-spacing:.5px;color:var(--muted);margin-top:18px}
 @media(max-width:480px){.hero-stack{font-size:11px;letter-spacing:0}}
+.hero-sage{font-size:14px;color:var(--muted);margin-top:14px}
