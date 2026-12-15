@@ -272,3 +272,10 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 }
 
 @media(min-width:901px){.tola-desktop .hero-copy h1.h1-lines{max-width:none}.h1-lines>span,.h1-lines>em{white-space:nowrap}}
+
+.dbt-art{background:#1d2633;color:#e3ebf5;border:1px solid #3d4b5e}
+.dbt-flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.dbt-flow i{font:italic 18px Georgia,serif;border:1px solid #8ea3bd;border-radius:20px;padding:4px 12px}
+.dbt-flow em{font-style:normal;color:#8ea3bd}
+#panel-work .project-card[data-kind="engineering"]{--project-accent:var(--accent-blue)}
+.project-card.dbt-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}.dbt-wide .project-art{height:260px}@media(max-width:700px){.project-card.dbt-wide{grid-template-columns:1fr;gap:5px}}
