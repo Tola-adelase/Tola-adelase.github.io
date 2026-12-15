@@ -229,3 +229,5 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 @media(hover:hover){.toolkit-strip:hover .toolkit-track{animation-play-state:paused}}
 @media(max-width:600px){.project-evidence>div{grid-template-columns:1fr;gap:2px}.project-evidence{gap:14px}.project-evidence dt{font-size:11px}.project-evidence dd{font-size:14px}.project-actions{flex-wrap:wrap;gap:14px}.contact-email{max-width:100%;overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){.toolkit-track{animation:none!important;transform:none!important}}
+
+@media(min-width:901px){.portfolio-studio .hero h1.h1-lines{font-size:clamp(52px,4.5vw,86px);letter-spacing:-.045em}.h1-lines>span,.h1-lines>em{white-space:nowrap}}

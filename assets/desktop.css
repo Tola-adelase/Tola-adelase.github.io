@@ -270,3 +270,5 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 #panel-work .project-info{padding:20px 18px 24px}
 #panel-work .lab-spotlight{padding-bottom:0;gap:0}
 }
+
+@media(min-width:901px){.tola-desktop .hero-copy h1.h1-lines{max-width:none}.h1-lines>span,.h1-lines>em{white-space:nowrap}}
