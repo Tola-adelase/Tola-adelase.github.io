@@ -1,30 +1,34 @@
 # LinkedIn copy — ready to review and paste
 
-Nothing here has been posted to LinkedIn.
+Nothing here has been posted to LinkedIn. Matches the portfolio as of 15 December 2026.
 
-## Suggested headline
+## Headline
 
-Data and Reporting Analyst at Sage | Power BI, SQL & DAX | MSc Data Science and Computational Intelligence | Building towards Data Science
+Data Analyst & Data Scientist | Power BI, Snowflake SQL, DAX, Python | Subscription & recurring-revenue analytics | Open to BI roles
 
 ## About
 
-I’m a Data and Reporting Analyst at Sage, supporting Commercial and Sales Operations across Manchester/Newcastle. I use Power BI, SQL, DAX and data modelling to turn business questions into clear reporting and useful insights.
+I'm a Data Analyst at Sage in Manchester, where I've spent four years owning subscription and recurring-revenue reporting for sales, finance and commercial teams. I work across the whole path: Snowflake SQL and Power Query to shape the data, DAX and data modelling in Power BI, and Python when a problem needs modelling.
 
-I’m building towards a career in Data Science, drawing on my commercial experience and MSc in Data Science and Computational Intelligence. I’m also completing the Multiverse Data Fellowship Level 4.
+A few results from that work:
+- A single governed upsell report that replaced local trackers and cut an estimated 6–10 hours of reconciliation per reporting cycle.
+- A revenue attrition dashboard that saves an estimated 150+ hours a year and showed losses were concentrated in a few products.
+- A weighted fuzzy-matching model that flagged thousands of duplicate CRM accounts so they can be excluded from reporting.
+- A win-probability model for sales opportunities with 0.88 ROC-AUC on held-out data.
 
-My portfolio brings together personal and academic work in experimentation, football analytics and natural language processing. I’m interested in the whole process: asking a useful question, checking the data, choosing an approach and explaining what the results can actually support.
+I hold an MSc in Data Science and Computational Intelligence and I'm completing the Multiverse Data Fellowship Level 4.
 
-Away from data, I write as axerhitta at Soft Musing by Tola.
+I'm open to BI and analytics engineering roles in Manchester (hybrid) or remote.
 
-Explore my work: https://tola-adelase.github.io/
+Portfolio: https://tola-adelase.github.io/
 
 ## Featured item 1 — portfolio
 
-Title: Tola Adelase | Data, curiosity and clear thinking
+Title: Adetola Adelase | Data Analyst & Data Scientist
 
 Link: https://tola-adelase.github.io/
 
-Description: My personal portfolio: analytical projects, interactive football exploration and writing. Each case study explains the question, my contribution, the evidence and its limits.
+Description: Four anonymised commercial projects with measured results, plus public case studies in football analytics, experimentation and NLP.
 
 ## Featured item 2 — interactive project
 
@@ -32,16 +36,16 @@ Title: Football Match Lab | Explore the game through data
 
 Link: https://tola-adelase.github.io/football-match-lab.html
 
-Description: Compare player contributions across the 2022 World Cup final and both semi-finals. Explore totals, per-90 rates and shot zones, with visible minutes and documented methods. Built with StatsBomb Open Data.
+Description: Compare player contributions across the 2022 World Cup final and both semi-finals. Explore totals, per-90 rates and shot zones, with documented methods. Built with StatsBomb Open Data.
 
-## Featured item 3 — experimentation
+## Featured item 3 — CV
 
-Title: A/B testing | Turning an experiment into a decision
+Title: Adetola Adelase | CV
 
-Link: https://tola-adelase.github.io/ab-testing-case-study.html
+Link: https://tola-adelase.github.io/assets/Adetola-Adelase-Public-CV.pdf
 
-Description: A review of a Udacity landing-page experiment, covering data cleaning, conversion rates, hypothesis testing and uncertainty. The focus is on what the evidence supports when deciding whether to launch.
+Description: Four years of subscription and recurring-revenue analytics at Sage: Power BI, Snowflake SQL, DAX and Python.
 
 ## When the custom domain is ready
 
-The domain has not been purchased or connected. Keep using the live GitHub Pages links above. After purchasing and verifying ownership, follow custom-domain.md, then update these links and the site’s canonical metadata together.
+The domain has not been purchased or connected. Keep using the live GitHub Pages links above. After purchasing and verifying ownership, follow custom-domain.md, then update these links and the site's canonical metadata together.
