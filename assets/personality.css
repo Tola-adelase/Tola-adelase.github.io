@@ -237,3 +237,5 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 .dbt-flow i{font:italic 18px Georgia,serif;border:1px solid #8ea3bd;border-radius:20px;padding:4px 12px}
 .dbt-flow em{font-style:normal;color:#8ea3bd}
 .dbt-card{margin-top:28px}.dbt-card .project-preview{display:flex;flex-direction:column;justify-content:space-between;gap:14px}.dbt-card .project-preview>p{font:10px monospace;letter-spacing:1px}
+.hero-hello{font-size:17px;color:var(--muted);margin:18px 0 -8px}.hero-stack{font:12px/1.7 monospace;letter-spacing:.5px;color:var(--muted);margin-top:18px}
+@media(max-width:480px){.hero-stack{font-size:11px;letter-spacing:0}}
