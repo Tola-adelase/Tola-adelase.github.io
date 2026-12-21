@@ -38,7 +38,6 @@ GitHub Pages publishes the root from `main`. [Domain setup](docs/custom-domain.m
 ## Portfolio review and profile copy
 
 - [Reviewer checklist](docs/portfolio-review.md)
-- [LinkedIn headline, About and Featured drafts](docs/linkedin-copy.md)
 - [Custom domain setup](docs/custom-domain.md)
 
 Match Lab includes the 2022 final and both semi-finals. Per-90 rates use second-resolution lineup intervals and recorded period durations, including stoppage time; appearances below 30 selected-period minutes have rates suppressed. Shot zones remain raw counts. Run `python3 -m unittest discover -s tests` to reconcile summaries with pinned source data.
