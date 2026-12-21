@@ -279,3 +279,6 @@ html[data-theme=light]{--accent-mint:#32604d;--accent-blue:#335d91;--accent-lila
 .dbt-flow em{font-style:normal;color:#8ea3bd}
 #panel-work .project-card[data-kind="engineering"]{--project-accent:var(--accent-blue)}
 .project-card.dbt-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}.dbt-wide .project-art{height:260px}@media(max-width:700px){.project-card.dbt-wide{grid-template-columns:1fr;gap:5px}}
+
+/* dbt card: fill the card height and centre the diagram */
+.dbt-wide{align-items:stretch}.dbt-wide .project-art{height:auto;min-height:260px;justify-content:center;gap:30px}.dbt-wide .project-art>span,.dbt-wide .project-art>small{text-align:center}

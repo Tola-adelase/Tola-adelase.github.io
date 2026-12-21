@@ -10,6 +10,7 @@ let shots=0,goals=0;const buttons=[...document.querySelectorAll('[data-shot]')],
 
 (() => {
   const section = document.getElementById('commercial-work');
+  if (!section) return;
   function showCommercialWork() {
     const dialog = document.getElementById('desktop-window');
     if (dialog.open) dialog.close();
